@@ -1,4 +1,4 @@
-# DETERMINING THE FUNCTIONS :
+# 1.1DETERMINING THE FUNCTIONS :
 <html xmlns:v="urn:schemas-microsoft-com:vml"
 xmlns:o="urn:schemas-microsoft-com:office:office"
 xmlns:x="urn:schemas-microsoft-com:office:excel"
@@ -78,3 +78,19 @@ SL.NO | FUNCTIONS
 </body>
 
 </html>
+
+
+1.2 SUBSYSTEMS IDENTIFIED :
+Subsystems Identified:
+1.	Paper Loading Unit.
+2.	Paper Aligning Unit.
+3.	Operating Unit.
+4.	Cutting Unit.
+5.	Withdrawal  Unit.
+
+
+
+
+
+
+
