@@ -80,7 +80,7 @@ SL.NO | FUNCTIONS
 </html>
 
 
-1.2 SUBSYSTEMS IDENTIFIED :
+## 1.2 SUBSYSTEMS IDENTIFIED :
 Subsystems Identified:
 1.	Paper Loading Unit.
 2.	Paper Aligning Unit.
