@@ -88,13 +88,18 @@ Subsystems Identified:
 4.	Cutting Unit.
 5.	Withdrawal  Unit.
 
+## 1.3 FUNCTION TREE :
 
-### 1.3 MORPHOLOGICAL CHART :
+![image](https://github.com/I-DIV-2023-2024-ODD/I4/assets/145777716/f2e6becc-c95e-47bf-b967-a7f67ae90c5f)
+
+
+
+### 1.4 MORPHOLOGICAL CHART :
 
 ![WhatsApp Image 2023-10-05 at 23 14 15_e71b8f22](https://github.com/I-DIV-2023-2024-ODD/I4/assets/145777716/f1a5d205-2063-43cf-98a0-9cf87882b203)
 
 
-### 1.4 CONCEPT GENERATION :
+### 1.5 CONCEPT GENERATION :
 
 
 
