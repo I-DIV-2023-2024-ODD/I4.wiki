@@ -1,4 +1,10 @@
-# QUESTIONS AND ANSWERS
+# NEED STATEMENT :
+DUE TO A LARGE DEMAND OF NEED OF A4 PAPERS IN THE MARKET THE MANUFACTURER HAS DECIDED TO GET A CARDHSEET CUTTING MACHINE WHICH CAN GIVE HIM A FINE AMOUNT OF PAPERS IN SHORT TIME INTERVAL.
+
+
+
+
+# 1.1  QUESTIONS AND ANSWERS
 
 <html xmlns:v="urn:schemas-microsoft-com:vml"
 xmlns:o="urn:schemas-microsoft-com:office:office"
@@ -281,7 +287,7 @@ td
 <body link="#1155CC" vlink="#1155CC">
 
 
-## BASIC SURVEYS AND CLEINT REQUIREMENTS :
+## 1.2 BASIC SURVEYS AND CLEINT REQUIREMENTS :
 
 SL  NO | BASIC OBSERVATION | CLIENT REQUIREMENTS
 -- | -- | --
@@ -298,12 +304,21 @@ SL  NO | BASIC OBSERVATION | CLIENT REQUIREMENTS
 
 </html>
 
-### PROBLEM DEFINITION :
-### PROBLEM DEFINITION BASED ON OBJECTIVES:
+# 1.3 PROBLEM DEFINITIONS :
+
+## 1.4  PROBLEM DEFINITION BASED ON OBJECTIVES:
+### PROBLEM DEFINITION DESIGN 1 :
+
 1.Design a portable semi-automatic cardsheet cutting machine, which is capable of producing a large number of A4 sheets in minmum amount of time. The machine should be easily accessible, should easily handle papers and should have weight mor than 3 kilograms, and should run on both battery and as well as electric supply.                                                                                                                                                                                                                                                 
 
-### PROBLEM DEFINITIONS BASED ON FUNCTIONS :
+
+## 1.5  PROBLEM DEFINITIONS BASED ON FUNCTIONS :
+### PROBLEM DEFINITON DESIGN 3 :
+
 2.Develop a compact A4 paper cutting machine,which should run on both electricity and battery, which is user friendly and can cut a minimum of 4 A4 papers in less than a minute,the machine should run on blade mechanism and size of the machine should not be more than  2 cubic feet,the machine should be both automatic as well as manually handleable. The machine should be associated with the alertness sensors for not causing any accident.    
 
-### PROBLEM DEFINITION BASED ON CONSTRAINTS :
+
+## 1.6  PROBLEM DEFINITION BASED ON CONSTRAINTS :
+### PROBLEM DEFINITION DESIGN 4 :
+
 3. Design a highly rapid paper cutting machine capable of handling A4-sized sheets with a focus on user-friendly operation for office environments,business works which should work on both electric supply and battery. The machine should not weight more than 3 kilograms and sized 2 cubic feet under 5000 rupees which is capable of producing 240 A4 sized papers in 1 minute. The presission of the machine should be cut in  Millimeteres(mm).There should be alertness sensors installed so that when there is any human in contact near the blades the machine should stop automatically. There should be an intimation alert after the work is completed, machine should be portable,should have a low maintainance cost.  
