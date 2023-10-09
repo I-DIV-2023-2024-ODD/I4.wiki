@@ -74,11 +74,8 @@ SL.NO | FUNCTIONS
 11 | Indicate the process completion
 
 
+### 1.2  ACTIVITY TO RECOGNISE USER AND DESIGNER's PERSPECTIVE :
 
-</body>
-
-</html>
-## 1.2 
 
 <html xmlns:v="urn:schemas-microsoft-com:vml"
 xmlns:o="urn:schemas-microsoft-com:office:office"
