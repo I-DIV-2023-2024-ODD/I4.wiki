@@ -96,11 +96,18 @@ Subsystems Identified:
 
 ### 1.4 MORPHOLOGICAL CHART :
 
-![WhatsApp Image 2023-10-05 at 23 45 01_253167b4](https://github.com/I-DIV-2023-2024-ODD/I4/assets/145777716/2b95da6d-a52a-4c31-b0d4-f784769cc880)
+![WhatsApp Image 2023-10-09 at 19 35 46_c15e8aeb](https://github.com/I-DIV-2023-2024-ODD/I4/assets/145777716/f60c7807-2c9d-4db1-84d3-1a7f192166e9)
+
 
 
 
 ### 1.5 CONCEPT GENERATION :
+
+
+### CONCEPT GENERATION 1:
+### CONCEPT GENERATION 2:
+### CONCEPT GENERATION 3:
+### CONCEPT GENERATION 4:
 
 
 
