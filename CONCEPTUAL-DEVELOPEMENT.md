@@ -207,17 +207,16 @@ SL NO | Functions   from User Perspective | Functions   from Designer perspectiv
 3 | Preferred size | Portable in size and userfriendly |  
 4 | Working of machine on   power supply | Both electricity and   battery |  
 5 | Control System | Have an interface and   a digitally operatable screen |  
-  |   |   |  
-7 | Safety Features | Machine should stop   working when human detection is near the blades |  
-8 | Speed | Rapid in cutting and should produce   "n" number of papers in seconds |  
-9 | Precission | In Milimeteres, It   offers high precission to ensure uniformity |  
-10 | Automation | Can be programmed to   cut different cards into their sizes and shapes |  
-11 | Waste management | Create a separate   minimization gauge for remaining waste from sheets |  
-12 | Maintainance | Machine should have a   minimum maintainance and  should be   durable |  
-13 | Design | Semi-Automatic   machine |  
-14 | Operator controls | Manually and   Automatic |  
-15 | Process Completion | Give an intimation   through alarm or a buzzer |  
-16 | Customization | Machine will have   many customizable option and is error handling |  
+6 | Safety Features | Machine should stop   working when human detection is near the blades |  
+7 | Speed | Rapid in cutting and should produce   "n" number of papers in seconds |  
+8 | Precission | In Milimeteres, It   offers high precission to ensure uniformity |  
+9 | Automation | Can be programmed to   cut different cards into their sizes and shapes |  
+10 | Waste management | Create a separate   minimization gauge for remaining waste from sheets |  
+11 | Maintainance | Machine should have a   minimum maintainance and  should be   durable |  
+12 | Design | Semi-Automatic   machine |  
+13 | Operator controls | Manually and   Automatic |  
+14 | Process Completion | Give an intimation   through alarm or a buzzer |  
+15 | Customization | Machine will have   many customizable option and is error handling |  
 
 
 
