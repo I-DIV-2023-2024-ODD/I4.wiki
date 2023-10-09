@@ -1,4 +1,4 @@
-# 1.1  DETERMINING THE FUNCTIONS :
+# 2.1  DETERMINING THE FUNCTIONS :
 <html xmlns:v="urn:schemas-microsoft-com:vml"
 xmlns:o="urn:schemas-microsoft-com:office:office"
 xmlns:x="urn:schemas-microsoft-com:office:excel"
@@ -74,7 +74,7 @@ SL.NO | FUNCTIONS
 11 | Indicate the process completion
 
 
-### 1.2  ACTIVITY TO RECOGNISE USER AND DESIGNER's PERSPECTIVE :
+### 2.2  ACTIVITY TO RECOGNISE USER AND DESIGNER's PERSPECTIVE :
 
 
 <html xmlns:v="urn:schemas-microsoft-com:vml"
@@ -391,7 +391,7 @@ td
 </html>
 
 
-## 1.3 SUBSYSTEMS IDENTIFIED :
+## 2.3 SUBSYSTEMS IDENTIFIED :
 Subsystems Identified:
 1.	Paper Loading Unit.
 2.	Paper Aligning Unit.
@@ -399,20 +399,20 @@ Subsystems Identified:
 4.	Cutting Unit.
 5.	Withdrawal  Unit.
 
-## 1.4 FUNCTION TREE :
+## 2.4 FUNCTION TREE :
 
 ![image](https://github.com/I-DIV-2023-2024-ODD/I4/assets/145777716/f2e6becc-c95e-47bf-b967-a7f67ae90c5f)
 
 
 
-### 1.5  ESTABLISHING THE MEANS-MORPHOLOGICAL CHART :
+### 2.5  ESTABLISHING THE MEANS-MORPHOLOGICAL CHART :
 
 ![WhatsApp Image 2023-10-09 at 19 35 46_c15e8aeb](https://github.com/I-DIV-2023-2024-ODD/I4/assets/145777716/f60c7807-2c9d-4db1-84d3-1a7f192166e9)
 
 
 
 
-### 1.6 CONCEPT GENERATION :
+### 2.6 CONCEPT GENERATION :
 
 
 ### CONCEPT GENERATION 1:
