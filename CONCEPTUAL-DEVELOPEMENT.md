@@ -406,7 +406,8 @@ Subsystems Identified:
 
 ### 2.5  ESTABLISHING THE MEANS-MORPHOLOGICAL CHART :
 
-![WhatsApp Image 2023-10-09 at 19 35 46_c15e8aeb](https://github.com/I-DIV-2023-2024-ODD/I4/assets/145777716/f60c7807-2c9d-4db1-84d3-1a7f192166e9)
+![WhatsApp Image 2023-10-12 at 22 56 59_b79c9289](https://github.com/I-DIV-2023-2024-ODD/I4/assets/145777716/c37b469c-605d-4765-9dc8-6e4e41d02077)
+
 
 
 
