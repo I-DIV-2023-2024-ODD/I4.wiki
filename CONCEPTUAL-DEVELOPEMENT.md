@@ -200,7 +200,7 @@ td
 
 
 Activity To Recognise User and Designer's Perspective |   |  
--- | -- | --
+--|--|--
 SL NO | Functions   from User Perspective | Functions   from Designer perspective |  
 1 | Paper Loading | Load with the needed   materials |  
 2 | Mechanism | Blade or laser mechanism |  
