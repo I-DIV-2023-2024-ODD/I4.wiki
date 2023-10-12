@@ -60,7 +60,7 @@ td
 
 
 SL.NO | FUNCTIONS
--- | --
+-- |
 1 | Loading the papers
 2 | Sense the size of papers
 3 | Hold the paper
