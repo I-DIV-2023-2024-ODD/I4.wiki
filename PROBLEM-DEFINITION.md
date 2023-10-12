@@ -138,8 +138,8 @@ TEAM NUMBER - 4 |   |   |   |  
   |   |   |  
   |   |   |   |   |  
   | Questions | Answers | Objective/Function/Constraint |   |  
-1 |What type of machine is your requirement ?| Cardsheet cutting machine |
-2 | Do you prefer automatic ,semi-automatic or Manual | Semi-Automatic |
+1 |What type of machine is your requirement ?| Cardsheet cutting machine | Objective |
+2 | Do you prefer automatic ,semi-automatic or Manual | Semi-Automatic | Objective |
 3 | What is your budget ? | 5000 | Constraint |   |  
 4 | What should be the   size of the machine ? | 2 cubic feet | Constraint |   |  
 5 | What size of paper do   you prefer your machine should cut  ? | A4 | Constraint |   |  
