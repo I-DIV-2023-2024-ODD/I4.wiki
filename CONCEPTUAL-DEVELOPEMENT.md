@@ -414,12 +414,24 @@ Subsystems Identified:
 
 ### 2.6 CONCEPT GENERATION :
 
-
 ### CONCEPT GENERATION 1:
+
+![WhatsApp Image 2023-10-13 at 00 06 39_74aaebe1](https://github.com/I-DIV-2023-2024-ODD/I4/assets/145777716/c3bfa548-8de7-437a-8c5b-42e04362a113)
+
+
 ### CONCEPT GENERATION 2:
+
+![WhatsApp Image 2023-10-12 at 18 55 17_8e7b5acc](https://github.com/I-DIV-2023-2024-ODD/I4/assets/145777716/80a32e39-40a5-4f08-ae83-af9af7672202)
+
+
 ### CONCEPT GENERATION 3:
+
+![WhatsApp Image 2023-10-13 at 00 06 39_333cf323](https://github.com/I-DIV-2023-2024-ODD/I4/assets/145777716/c81a8edd-8860-4881-8f3b-66083cd8be22)
+
+
 ### CONCEPT GENERATION 4:
 
+![WhatsApp Image 2023-10-13 at 00 06 39_38386b2d](https://github.com/I-DIV-2023-2024-ODD/I4/assets/145777716/47441669-37e7-4a13-acf1-6ea90882982d)
 
 
 
