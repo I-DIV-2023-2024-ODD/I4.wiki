@@ -138,26 +138,25 @@ TEAM NUMBER - 4 |   |   |   |  
   |   |   |  
   |   |   |   |   |  
   | Questions | Answers | Objective/Function/Constraint |   |  
-1 | What is your budget ? | 5000 | Constraint |   |  
-2 | What should be the   size of the machine ? | 2 cubic feet | Constraint |   |  
-3 | What size of paper do   you prefer your machine should cut  ? | A4 | Constraint |   |  
-4 | What should be the   weight of the machine ? | 3 kilograms | Constraint |   |  
-5 | What type of power   supply do you prefer Battery Or Electricity ? | Both electricity and   battery | Objective |   |  
-6 | What should be   the  production capacity in terms of   sheets per hour? | 240| Constraint |   |  
-7 | What type of cutting   mechanism do you prefer ? | Blade cutting   mechanism | Function |   |  
-8 | What is the desired   cutting precission ? | In Milimeters | Function |   |  
-9 | What safety feature   should be installed to prevent accident ? | An alarm , emergency   stop | Function |   |  
-10 | What type of control   system should you think should be preffered ? | Semi Automatic | Objective |   |  
-11 | What Operating system   should be preffered in the machine ? | Buttons And   touschscreen | Function |   |  
-12 | What should be the   desired cutting speed of the machine ? | 4 sheets per minute| Function |   |  
+1 |What type of machine is your requirement ?| Cardsheet cutting machine |
+2 | Do you prefer automatic ,semi-automatic or Manual | Semi-Automatic |
+3 | What is your budget ? | 5000 | Constraint |   |  
+4 | What should be the   size of the machine ? | 2 cubic feet | Constraint |   |  
+5 | What size of paper do   you prefer your machine should cut  ? | A4 | Constraint |   |  
+6 | What should be the   weight of the machine ? | 3 kilograms | Constraint |   |  
+7 | What type of power   supply do you prefer Battery Or Electricity ? | Both electricity and   battery | Objective |   |  
+8 | What should be   the  production capacity in terms of   sheets per hour? | 240| Constraint |   |  
+9 | What type of cutting   mechanism do you prefer ? | Blade cutting   mechanism | Function |   |    
+10 | What safety feature   should be installed to prevent accident ? | An alarm , emergency   stop | Function |   |  
+11 | What type of control   system should you think should be preffered ? | Semi Automatic | Objective |   |  
+12 | What Operating system   should be preffered in the machine ? | Buttons And   touschscreen | Function |   |    
 13 | What alertness   feature you want to be installed after the work is done ? | An buzzer should ring   after the work is done | Function |   |  
 14 | What type of the   materials should be cut using the machine ? | Paper | Objective |   |  
 15 | What design should   the machine consist either fixed or portable ? | It should be portable | Objective |   |  
 16 | How will cut sheets be collected or   dispensed after cutting ? | Stacker | Function |   |  
 17 | How will the sheets   be fed into the machine ? | Manually | Constraint |   |  
-18 | What regular   maintenance will be required, and how often? | Every 6 months | Constraint |   |  
-19 | How will the machine   handle jams and issues during operation? | An error will be   shown on the screen interface | Function |   |  
-20 | Is it accessible   through all devices ? | Yes Through mobile   phones and through pc's | Function |   |  
+18 | What regular   maintenance will be required, and how often? | Every 6 months | Constraint |   |    
+19 | Is it accessible   through all devices ? | Yes Through mobile   phones and through pc's | Function |   |  
   |   |   |   |   |  
 
 
