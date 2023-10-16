@@ -390,7 +390,16 @@ td
 </html>
 
 
-## 2.3 SUBSYSTEMS IDENTIFIED :
+
+## 2.3  FUNCTION TREE :
+
+![image](https://github.com/I-DIV-2023-2024-ODD/I4/assets/145777716/f2e6becc-c95e-47bf-b967-a7f67ae90c5f)
+
+## 2.4 FUNCTION CLUSTERING :
+
+![WhatsApp Image 2023-10-16 at 19 54 57_5eb79397](https://github.com/I-DIV-2023-2024-ODD/I4/assets/145777716/7ae19264-ff0e-4046-a344-908077b37e47)
+
+### 2.5 SUBSYSTEMS IDENTIFIED :
 Subsystems Identified:
 1.	Paper Loading Unit.
 2.	Paper Aligning Unit.
@@ -398,13 +407,11 @@ Subsystems Identified:
 4.	Cutting Unit.
 5.	Withdrawal  Unit.
 
-## 2.4 FUNCTION TREE :
-
-![image](https://github.com/I-DIV-2023-2024-ODD/I4/assets/145777716/f2e6becc-c95e-47bf-b967-a7f67ae90c5f)
 
 
 
-### 2.5  ESTABLISHING THE MEANS-MORPHOLOGICAL CHART :
+
+### 2.6 ESTABLISHING THE MEANS-MORPHOLOGICAL CHART :
 
 ![WhatsApp Image 2023-10-12 at 22 56 59_b79c9289](https://github.com/I-DIV-2023-2024-ODD/I4/assets/145777716/c37b469c-605d-4765-9dc8-6e4e41d02077)
 
@@ -412,7 +419,7 @@ Subsystems Identified:
 
 
 
-### 2.6 CONCEPT GENERATION :
+### 2.7 CONCEPT GENERATION :
 
 ### CONCEPT GENERATION 1:
 
