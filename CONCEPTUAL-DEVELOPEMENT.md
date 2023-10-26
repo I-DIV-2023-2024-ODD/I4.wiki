@@ -392,15 +392,14 @@ td
 
 
 ## 2.3  FUNCTION TREE :
-![image](https://github.com/I-DIV-2023-2024-ODD/I4/assets/145777716/b1d99d65-7167-4f50-807b-fdffc454b59c)
-
 
 
 
 
 ## 2.4 FUNCTION CLUSTERING :
+![WhatsApp Image 2023-10-26 at 21 37 12_70b7aaa6](https://github.com/I-DIV-2023-2024-ODD/I4/assets/145777716/3065d1f8-3c4c-480f-8946-b5147b91776a)
 
-![WhatsApp Image 2023-10-16 at 19 54 57_5eb79397](https://github.com/I-DIV-2023-2024-ODD/I4/assets/145777716/7ae19264-ff0e-4046-a344-908077b37e47)
+
 
 ### 2.5 SUBSYSTEMS IDENTIFIED :
 Subsystems Identified:
