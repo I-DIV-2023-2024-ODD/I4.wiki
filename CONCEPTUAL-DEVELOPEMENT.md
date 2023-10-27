@@ -403,11 +403,10 @@ td
 
 ### 2.5 SUBSYSTEMS IDENTIFIED :
 Subsystems Identified:
-1.	Paper Loading Unit.
-2.	Paper Aligning Unit.
+1.	Loading / Moving Unit.
+2.	Automation / Cutting Unit.
 3.	Operating Unit.
-4.	Cutting Unit.
-5.	Withdrawal  Unit.
+4.	Collection Unit.
 
 
 
