@@ -291,7 +291,7 @@ td
 SL  NO | BASIC OBSERVATION | CLIENT REQUIREMENTS
 -- | -- | --
 1 | Machine design | Semi-Automatic
-2 | Machine budget | Under 5000
+2 | Machine budget | Under 3000
 3 | Materials that need to be cut | Cardsheet
 4 | Minimum amount of paper production | 4 papers per minute
 5 | Machine operation | Should be user-friendly and easily operatable
