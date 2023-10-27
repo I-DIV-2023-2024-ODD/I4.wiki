@@ -204,17 +204,17 @@ Activity To Recognise User and Designer's Perspective |   |  
 SL NO | Functions   from User Perspective | Functions   from Designer perspective |  
 1 | Paper Loading | Load with the needed   materials |  
 2 | Mechanism | Blade or laser mechanism |  
- |  | Portable in size and userfriendly |  
- |  | Both electricity and   battery |  
- |  | Have an interface and   a digitally operatable screen |  
- |  | Machine should stop   working when human detection is near the blades |    
+  |  | Portable in size and userfriendly |  
+  |  | Both electricity and   battery |  
+  |  | Have an interface and   a digitally operatable screen |  
+  |  | Machine should stop   working when human detection is near the blades |    
 3 |  Machine Working | Can be programmed to   cut different cards into their sizes and shapes |  
- |  | Create a separate   minimization gauge for remaining waste from sheets |  
- |  | Machine should have a   minimum maintainance and  should be   durable |  
- |  | Semi-Automatic   machine |  
- | | Manually and   Automatic |  
- | | Give an intimation   through alarm or a buzzer |  
- |  | Machine will have   many customizable option and is error handling |  
+  |  | Create a separate   minimization gauge for remaining waste from sheets |  
+  |  | Machine should have a   minimum maintainance and  should be   durable |  
+  |  | Semi-Automatic   machine |  
+  | | Manually and   Automatic |  
+  | | Give an intimation   through alarm or a buzzer |  
+  |  | Machine will have   many customizable option and is error handling |  
 
 
 
