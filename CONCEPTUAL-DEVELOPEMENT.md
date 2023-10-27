@@ -204,19 +204,17 @@ Activity To Recognise User and Designer's Perspective |   |  
 SL NO | Functions   from User Perspective | Functions   from Designer perspective |  
 1 | Paper Loading | Load with the needed   materials |  
 2 | Mechanism | Blade or laser mechanism |  
-3 | Preferred size | Portable in size and userfriendly |  
-4 | Working of machine on   power supply | Both electricity and   battery |  
-5 | Control System | Have an interface and   a digitally operatable screen |  
-6 | Safety Features | Machine should stop   working when human detection is near the blades |  
-7 | Speed | Rapid in cutting and should produce   "n" number of papers in seconds |  
-8 | Precission | In Milimeteres, It   offers high precission to ensure uniformity |  
-9 | Automation | Can be programmed to   cut different cards into their sizes and shapes |  
-10 | Waste management | Create a separate   minimization gauge for remaining waste from sheets |  
-11 | Maintainance | Machine should have a   minimum maintainance and  should be   durable |  
-12 | Design | Semi-Automatic   machine |  
-13 | Operator controls | Manually and   Automatic |  
-14 | Process Completion | Give an intimation   through alarm or a buzzer |  
-15 | Customization | Machine will have   many customizable option and is error handling |  
+3 |  | Portable in size and userfriendly |  
+4 |  | Both electricity and   battery |  
+5 |  | Have an interface and   a digitally operatable screen |  
+6 |  | Machine should stop   working when human detection is near the blades |    
+7 |  Machine Working | Can be programmed to   cut different cards into their sizes and shapes |  
+8 |  | Create a separate   minimization gauge for remaining waste from sheets |  
+9 |  | Machine should have a   minimum maintainance and  should be   durable |  
+10 |  | Semi-Automatic   machine |  
+11 | | Manually and   Automatic |  
+12 | | Give an intimation   through alarm or a buzzer |  
+13 |  | Machine will have   many customizable option and is error handling |  
 
 
 
