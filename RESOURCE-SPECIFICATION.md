@@ -54,6 +54,8 @@ Torque is 8.6.
 
 Therefore the required RPM of the motor is 3.5
 The motor selected is Stepper motor.
+The Safety Factor = 1.5
+Torque*Safety factor=8.6*1.5=12.9
 
 
 
