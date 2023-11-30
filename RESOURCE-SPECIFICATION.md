@@ -60,8 +60,14 @@ Torque*Safety factor=8.6*1.5=12.9
 ADAPTER SELECTION :
 The adapter is selected on the basis of the following factors :
 
-The current Through the arduino is 5v.
+The Voltage Through the arduino is 5v.
 Current through the Stepper motor(2) =240mA * 2 = 480 mA
+
+Power = Current * Voltage
+Power = 480*5*10^-3
+Power = 2.4 Watt
+
+Therefore the adapter selected is 
 
 
 
