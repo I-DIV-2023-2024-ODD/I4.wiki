@@ -143,7 +143,7 @@ td
 <!--StartFragment-->
 
 
-Pugh   chart for the 4 alternative designs shown in figures
+Pugh   chart for the 4 alternative designs as shown :
 --
 Design Objectives | Weights | Design 1 | Design 2 | Design 3 | Design 4
 |--|--|--|--|--|--|
