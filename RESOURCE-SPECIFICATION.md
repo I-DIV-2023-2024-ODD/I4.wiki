@@ -67,7 +67,7 @@ Power = Current * Voltage
 Power = 480*5*10^-3
 Power = 2.4 Watt
 
-Therefore the adapter selected is 2 Volts.
+Therefore the adapter selected is 12 Volts.
 
 
 
