@@ -9,7 +9,7 @@ Mass of Acrylic sheet (m1):
 Density*Volume=0.0018*0.006016
 Mass of acrylic sheet = 0.0001099 kg
 
-Mass of stepper motor(m2):
+Mass of Dc motor(m2):
 m2=0.25*2=0.5 kg
 
 Mass of Gear's(m3):
@@ -53,15 +53,15 @@ T=8.6
 Torque is 8.6.
 
 Therefore the required RPM of the motor is 3.5
-The motor selected is Stepper motor.
+The motor selected is Dc  motor.
 The Safety Factor = 1.5
 Torque*Safety factor=8.6*1.5=12.9
 
 ADAPTER SELECTION :
 The adapter is selected on the basis of the following factors :
 
-The Voltage Through the arduino is 5v.
-Current through the Stepper motor(2) =240mA * 2 = 480 mA
+The Voltage Through the Arduino is 5v.
+Current through the Dc Motor motor(2) =240mA * 2 = 480 mA
 
 Power = Current * Voltage
 Power = 480*5*10^-3
