@@ -1,6 +1,6 @@
-ACTUATOR SELECTION:
+# ACTUATOR SELECTION:
 
-CALCULATION OF MODEL:
+## CALCULATION OF MODEL:
 Calculation of Masses :
 
 Radius = 0.2m
@@ -23,7 +23,7 @@ m5=Density*volume
 m5=0.0015*25.13=0.37 kg
 
 
-Volume calculation:
+### Volume calculation:
 
 Volume of acrylic sheet :
 l*b*h=0.47*0.32*0.004
@@ -44,7 +44,7 @@ F=μ*m
 F=0.6*0.62
 F=0.372
 
-TORQUE CALCULATION:
+## TORQUE CALCULATION:
 
 Now for Torque:
 T=F*r
@@ -57,7 +57,7 @@ The motor selected is Dc  motor.
 The Safety Factor = 1.5
 Torque*Safety factor=8.6*1.5=12.9
 
-ADAPTER SELECTION :
+## ADAPTER SELECTION :
 The adapter is selected on the basis of the following factors :
 
 The Voltage Through the Arduino is 5v.
