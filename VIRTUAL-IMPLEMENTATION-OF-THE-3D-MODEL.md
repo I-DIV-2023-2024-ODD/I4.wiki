@@ -7,7 +7,7 @@ https://autode.sk/3TdgU0j
 ## BLADECUTTER:
 https://autode.sk/3TaiD6C
 
-## STEPPER MOTOR:
+## DC MOTOR:
 https://autode.sk/3TaRvVc
 
 ## GEAR:
