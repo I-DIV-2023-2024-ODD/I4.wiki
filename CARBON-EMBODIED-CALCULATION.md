@@ -1,11 +1,11 @@
-EMBODIED ENERGY CALCULATION :
+# EMBODIED ENERGY CALCULATION :
 
 LET US ASSUME THAT :
 Our machine works for 3 hours daily.
 Carbon emission factor = 0.85
 Cost of the electricity = Rs.6
 
-CALCULATION:
+## CALCULATION:
 
 Power consumption = 2.4 Watt
 Energy consumed in a day = 3*2.4 = 7.5 watt = 0.007 Kilo Watt
