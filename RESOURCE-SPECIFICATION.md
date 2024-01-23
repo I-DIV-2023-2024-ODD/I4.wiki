@@ -7,7 +7,7 @@ Radius = 0.2m
 
 Mass of Acrylic sheet (m1):
 Density*Volume=0.0018*0.006016
-Mass of acrylic sheet = 0.0001099 kg
+Mass of acrylic sheet = 0.1099 kg
 
 Mass of Dc motor(m2):
 m2=0.25*2=0.5 kg
@@ -27,7 +27,7 @@ m5=0.0015*25.13=0.37 kg
 
 Volume of acrylic sheet :
 l*b*h=0.47*0.32*0.004
-=0.006016 
+=0.6016 
 
 Volume of roller :
 V=3.142*r*r*h
