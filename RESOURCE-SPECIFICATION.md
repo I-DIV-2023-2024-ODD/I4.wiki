@@ -36,7 +36,7 @@ V= 25.13
 
 Total mass=m1+m2+m3+m4+m5
 M=0.0001099+0.5+0.1+0.3+0.37
-M=0.62 kg
+M=1.27 kg
 
 Horizontal Force:
 F=μ*m*g
